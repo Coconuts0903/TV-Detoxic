@@ -1,4 +1,4 @@
-# TV-customization
+# TV-Detoxic
 
 面向 Android TV / Google TV 的电视自定义与部署资料。
 
